@@ -7,6 +7,7 @@ This page will provide a short description and link for possible tools to use fo
 * Language: Python/R/Matlab
    + Dependency: PyTorch/Keras/OpenCV
 * Keypoints: ##
+* Pre-trained: yes/no
 
 This is an example of the format for this list.
 
