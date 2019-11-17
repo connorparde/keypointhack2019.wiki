@@ -4,7 +4,7 @@ This list provides a short description and link for possible tools to use for th
 
 ### "[Facial Keypoint Detection](https://www.kaggle.com/karanjakhar/facial-keypoint-detection/data)" by Karan Jakhar on Kaggle
 * Language: Python
-  * Dependencies: Keras (I think)
+  * Dependencies: Keras
 * Keypoints: 15
 * Pre-trained: no
 
@@ -26,6 +26,7 @@ Openly available code for a project in the Udacity online Computer Vision course
   * Dependencies: n/a
 * Keypoints: Option to load predefined points or select manually (uses cpselect)
 * Pre-trained: n/a
+* License: MIT
 
 ### "[facemorpher](https://github.com/alyssaq/face_morpher)" by Alyssa Quek on Github
 * Language: Python
