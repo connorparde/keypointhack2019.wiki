@@ -36,5 +36,5 @@ Openly available code for a project in the Udacity online Computer Vision course
 
 ## Miscellaneous
 
-### "(Face-Swap)[https://github.com/mrgloom/Face-Swap]" by mrgloom on Github
+### "[Face-Swap](https://github.com/mrgloom/Face-Swap)" by mrgloom on Github
 Convenient list of existing tools for face swapping, image morphing, etc.
