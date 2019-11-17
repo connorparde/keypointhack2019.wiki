@@ -8,6 +8,8 @@ This list provides a short description and link for possible tools to use for th
 * Keypoints: 15
 * Pre-trained: no
 
+Code runs on Kaggle servers. No installation needed.
+
 ### "[P1_Facial_Keypoints](https://github.com/udacity/P1_Facial_Keypoints)" by Udacity on Github
 * Language: Python
   * Dependencies: Pytorch, OpenCV
