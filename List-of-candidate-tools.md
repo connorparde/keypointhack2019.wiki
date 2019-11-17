@@ -1,39 +1,33 @@
-This page will provide a short description and link for possible tools to use for this project.
+This list provides a short description and link for possible tools to use for this project.
 
-# Facial Keypoint Detection
+## Facial Keypoint Detection
 
-## "Facial Keypoint Detection" by Karan Jakhar (through Kaggle)
-### https://www.kaggle.com/karanjakhar/facial-keypoint-detection/data
+### "[Facial Keypoint Detection](https://www.kaggle.com/karanjakhar/facial-keypoint-detection/data)" by Karan Jakhar on Kaggle
 * Language: Python
-   + Dependencies: Keras (I think)
+  * Dependencies: Keras (I think)
 * Keypoints: 15
 * Pre-trained: no
 
-## "P1_Facial_Keypoints" by Udacity on Github
-### https://github.com/udacity/P1_Facial_Keypoints
+### "[P1_Facial_Keypoints](https://github.com/udacity/P1_Facial_Keypoints)" by Udacity on Github
 * Language: Python
-   + Dependencies: Pytorch, OpenCV
+  * Dependencies: Pytorch, OpenCV
 * Keypoints: 68
 * Pre-trained: no
+* License: MIT
 
-This is openly available code for a project in the Udacity online Computer Vision course.
+Openly available code for a project in the Udacity online Computer Vision course.
 
-# Morphing
+## Morphing
 
-## 
-### [image-morphing](https://github.com/HYPJUDY/image-morphing.git)
+### "[image-morphing](https://github.com/HYPJUDY/image-morphing.git)" by Yupan Huang on Github
 * Language: Matlab
-   + Dependency: n/a
+  * Dependencies: n/a
 * Keypoints: Option to load predefined points or select manually (uses cpselect)
 * Pre-trained: n/a
 
-***
-
-## Example Tool Name
-### [Example link](https://github.com/cxp126030/keypointhack2019)
-* Language: Python/R/Matlab
-   + Dependencies: PyTorch/Keras/OpenCV
-* Keypoints: ##
-* Pre-trained: yes/no
-
-This is an example of the format for this list.
+### "[facemorpher](https://github.com/alyssaq/face_morpher)" by Alyssa Quek on Github
+* Language: Python
+  * Dependencies: OpenCV
+* Keypoints: Automatically locates 68 keypoints with dlib
+* Pre-trained: yes
+* License: MIT
